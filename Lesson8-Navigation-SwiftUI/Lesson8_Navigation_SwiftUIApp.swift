@@ -11,7 +11,13 @@ import SwiftUI
 struct Lesson8_Navigation_SwiftUIApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+//            ContentView()
+//            ContentView2()
+//            ContentView3()
+//            ContentView4()
+//            ContentView5()
+//            ContentView6()
+            ContentView7()
         }
     }
 }
