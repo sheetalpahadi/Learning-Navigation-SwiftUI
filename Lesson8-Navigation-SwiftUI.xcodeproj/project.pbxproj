@@ -216,7 +216,7 @@
 			children = (
 				84E1B5612E49449200043C4D /* Method7-Sheets */,
 				84E1B5582E491A0E00043C4D /* Method6-AppRouter */,
-				84EDF4042E489A7C0055B8FC /* Method4-Publisher-Subscriber */,
+				84EDF4042E489A7C0055B8FC /* Method5-Publisher-Subscriber */,
 				84EDF3FD2E46B5360055B8FC /* Method4-Bindings */,
 				84EDF3F62E45EFAF0055B8FC /* Method-3-RightPropertyWrappers */,
 				84EDF3F12E45473D0055B8FC /* CommonViews */,
@@ -279,13 +279,13 @@
 			path = "Method4-Bindings";
 			sourceTree = "<group>";
 		};
-		84EDF4042E489A7C0055B8FC /* Method4-Publisher-Subscriber */ = {
+		84EDF4042E489A7C0055B8FC /* Method5-Publisher-Subscriber */ = {
 			isa = PBXGroup;
 			children = (
 				84EDF4052E489A980055B8FC /* HomePageView5.swift */,
 				84EDF4072E489BA20055B8FC /* ProductDetailsView5.swift */,
 			);
-			path = "Method4-Publisher-Subscriber";
+			path = "Method5-Publisher-Subscriber";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
